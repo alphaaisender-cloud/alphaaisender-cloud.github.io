@@ -22,13 +22,16 @@
 <meta property="og:title" content="Breach &amp; Trace — 诈骗与网络犯罪调查（FBI 与法庭记录）">
 <meta property="og:description" content="基于 FBI 警报、美国司法部公告和法庭记录，对真实诈骗和网络犯罪案件进行纪录片式调查——并告诉您具体该怎么做，让这类事情永远不会发生在您或您父母身上。">
 <meta property="og:url" content="https://alphaaisender-cloud.github.io/zh/">
-<meta property="og:image" content="https://i.ytimg.com/vi/I2dbCi8bNIE/maxresdefault.jpg">
-<meta name="twitter:image" content="https://i.ytimg.com/vi/I2dbCi8bNIE/maxresdefault.jpg">
+<meta property="og:image" content="https://i.ytimg.com/vi/zojCnmJYBN8/maxresdefault.jpg">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/zojCnmJYBN8/maxresdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070b14">
 <meta name="google-site-verification" content="_w_1zBVwxqQRp-HVf6KMGrCF21EHypDe6wv_x2j7TSw">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "facb5fda64f14b97b81d4a43e72a85cc"}'></script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070b14'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff0033'/%3E%3C/svg%3E">
+<link rel="icon" href="https://alphaaisender-cloud.github.io/favicon.ico" sizes="48x48">
+<link rel="icon" href="https://alphaaisender-cloud.github.io/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://alphaaisender-cloud.github.io/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://alphaaisender-cloud.github.io/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Breach &amp; Trace" href="https://alphaaisender-cloud.github.io/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -194,13 +197,24 @@ footer a{color:var(--soft)}
 .tagchip{background:var(--panel);border:1px solid var(--line);color:var(--soft)!important;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
 .tagchip:hover{border-color:var(--red);color:#fff!important;text-decoration:none}
 
+/* case page on phones: title, then the video, then the text (watch page, 23.12.2026) */
+@media (max-width:980px){
+ .case-hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .case-hero .wrap>div:first-child{display:contents}
+ .case-hero .crumbs{order:1}.case-hero .kick{order:2}.case-hero h1{order:3}
+ .case-hero .player{order:4;margin:6px 0 22px}.case-hero .answer{order:5}.case-hero .acts{order:6}.case-hero .small{order:7}
+}
+/* labels sit under the thumbnail, not on it: they covered the words on our covers (23.12.2026) */
+.ctag{display:inline-block;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;margin-inline-end:6px;font-size:12px;font-weight:700}
+.case-hero .wrap{align-items:start}
+
 :root{--fh:'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif;--fb:Inter,'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://alphaaisender-cloud.github.io/#org", "name": "Breach & Trace", "url": "https://alphaaisender-cloud.github.io/", "description": "基于 FBI 警报、美国司法部公告和法庭记录，对真实诈骗和网络犯罪案件进行纪录片式调查——并告诉您具体该怎么做，让这类事情永远不会发生在您或您父母身上。", "sameAs": ["https://www.youtube.com/@BreachAndTrace", "https://x.com/BreachAndTrace"], "logo": "https://alphaaisender-cloud.github.io/logo.png", "founder": {"@type": "Person", "name": "Dimitri B.", "jobTitle": "创始人 · 诈骗与网络犯罪调查员", "sameAs": ["https://x.com/BreachAndTrace"]}, "email": "alpha.ai.sender@gmail.com"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://alphaaisender-cloud.github.io/#site", "name": "Breach & Trace", "url": "https://alphaaisender-cloud.github.io/", "publisher": {"@id": "https://alphaaisender-cloud.github.io/#org"}, "inLanguage": ["en", "de", "fr", "es", "ru", "zh-Hans", "ja", "ar"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/", "name": "7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人"}, {"@type": "ListItem", "position": 2, "url": "https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/", "name": "加密货币损失 4.4 万美元？接下来是假冒 FBI 的诈骗"}, {"@type": "ListItem", "position": 3, "url": "https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/", "name": "如果你用 DoorDash，小心这个新骗局"}, {"@type": "ListItem", "position": 4, "url": "https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/", "name": "AI 黑客破解了加密吗？没有。他们做了更糟的事"}, {"@type": "ListItem", "position": 5, "url": "https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/", "name": "YouTube 博主把骗子拍了下来：6,500 万美元大案曝光"}, {"@type": "ListItem", "position": 6, "url": "https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/", "name": "免费试用品骗局：商场里一份小样为何让她损失 53,500 美元"}, {"@type": "ListItem", "position": 7, "url": "https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/", "name": "为什么接起骚扰电话后没人说话（这不是故障）"}, {"@type": "ListItem", "position": 8, "url": "https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/", "name": "抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易"}, {"@type": "ListItem", "position": 9, "url": "https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/", "name": "史上最大医院勒索软件攻击？7000 万份病历"}, {"@type": "ListItem", "position": 10, "url": "https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/", "name": "电诈园区：FBI 刚刚端掉 29 个针对你的诈骗中心"}, {"@type": "ListItem", "position": 11, "url": "https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/", "name": "冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失"}, {"@type": "ListItem", "position": 12, "url": "https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/", "name": "SIM 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元"}, {"@type": "ListItem", "position": 13, "url": "https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/", "name": "冒充苹果客服诈骗：一通电话让她损失近 60 万美元"}, {"@type": "ListItem", "position": 14, "url": "https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/", "name": "情感诈骗：如果网恋对象提出这个要求，那就是假的"}, {"@type": "ListItem", "position": 15, "url": "https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/", "name": "GTA 6 PS5 模拟器和 PC 下载：都是假的——里面到底是什么"}, {"@type": "ListItem", "position": 16, "url": "https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/", "name": "2026 黑色星期五优惠：虚假网站如何盗走你的银行卡"}, {"@type": "ListItem", "position": 17, "url": "https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/", "name": "CIA 金条案：一名官员如何用一句话骗走 1.94 亿美元"}, {"@type": "ListItem", "position": 18, "url": "https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/", "name": "为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站"}, {"@type": "ListItem", "position": 19, "url": "https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/", "name": "ShinyHunters 落网：黑进 FBI 的黑客组织（纪录片）"}, {"@type": "ListItem", "position": 20, "url": "https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/", "name": "你的信息在暗网上吗？1.53 亿份身份证件曾被出售"}, {"@type": "ListItem", "position": 21, "url": "https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/", "name": "11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的"}, {"@type": "ListItem", "position": 22, "url": "https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/", "name": "币安被黑：一场假面试，20 分钟卷走 63 亿美元"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://alphaaisender-cloud.github.io/zh/cases/tiffany-henyard-indictment/", "name": "蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么"}, {"@type": "ListItem", "position": 2, "url": "https://alphaaisender-cloud.github.io/zh/cases/deposit-insurance-cyberattack/", "name": "存款保险不赔网络攻击——真正能保护你的是这些"}, {"@type": "ListItem", "position": 3, "url": "https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-us-banks/", "name": "AI 黑客已进入美国银行——你的钱会怎样"}, {"@type": "ListItem", "position": 4, "url": "https://alphaaisender-cloud.github.io/zh/cases/navy-security-clearance-fraud/", "name": "花钱买美国海军“绝密”安全许可：检方怎么说"}, {"@type": "ListItem", "position": 5, "url": "https://alphaaisender-cloud.github.io/zh/cases/ai-cyberattack-nasa-17-states/", "name": "AI 网络战打到美国：NASA、17 个州、80 个机构"}, {"@type": "ListItem", "position": 6, "url": "https://alphaaisender-cloud.github.io/zh/cases/account-takeover-login-alert/", "name": "收到这种登录提醒？可能已有人进入你的账户（FBI 警告）"}, {"@type": "ListItem", "position": 7, "url": "https://alphaaisender-cloud.github.io/zh/cases/bitcoin-quantum-wallet-scam/", "name": "收到比特币“量子钱包”短信？2 家交易所说这是骗局"}, {"@type": "ListItem", "position": 8, "url": "https://alphaaisender-cloud.github.io/zh/cases/albuquerque-dwi-bribery-ring/", "name": "FBI 端掉阿尔伯克基酒驾执法警察：MADD“年度警官”收受贿赂"}, {"@type": "ListItem", "position": 9, "url": "https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/", "name": "7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人"}, {"@type": "ListItem", "position": 10, "url": "https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/", "name": "加密货币损失 4.4 万美元？接下来是假冒 FBI 的诈骗"}, {"@type": "ListItem", "position": 11, "url": "https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/", "name": "如果你用 DoorDash，小心这个新骗局"}, {"@type": "ListItem", "position": 12, "url": "https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/", "name": "AI 黑客破解了加密吗？没有。他们做了更糟的事"}, {"@type": "ListItem", "position": 13, "url": "https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/", "name": "YouTube 博主把骗子拍了下来：6,500 万美元大案曝光"}, {"@type": "ListItem", "position": 14, "url": "https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/", "name": "免费试用品骗局：商场里一份小样为何让她损失 53,500 美元"}, {"@type": "ListItem", "position": 15, "url": "https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/", "name": "为什么接起骚扰电话后没人说话（这不是故障）"}, {"@type": "ListItem", "position": 16, "url": "https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/", "name": "抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易"}, {"@type": "ListItem", "position": 17, "url": "https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/", "name": "史上最大医院勒索软件攻击？7000 万份病历"}, {"@type": "ListItem", "position": 18, "url": "https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/", "name": "电诈园区：FBI 刚刚端掉 29 个针对你的诈骗中心"}, {"@type": "ListItem", "position": 19, "url": "https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/", "name": "冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失"}, {"@type": "ListItem", "position": 20, "url": "https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/", "name": "SIM 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元"}, {"@type": "ListItem", "position": 21, "url": "https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/", "name": "冒充苹果客服诈骗：一通电话让她损失近 60 万美元"}, {"@type": "ListItem", "position": 22, "url": "https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/", "name": "情感诈骗：如果网恋对象提出这个要求，那就是假的"}, {"@type": "ListItem", "position": 23, "url": "https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/", "name": "GTA 6 PS5 模拟器和 PC 下载：都是假的——里面到底是什么"}, {"@type": "ListItem", "position": 24, "url": "https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/", "name": "2026 黑色星期五优惠：虚假网站如何盗走你的银行卡"}, {"@type": "ListItem", "position": 25, "url": "https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/", "name": "CIA 金条案：一名官员如何用一句话骗走 1.94 亿美元"}, {"@type": "ListItem", "position": 26, "url": "https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/", "name": "为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站"}, {"@type": "ListItem", "position": 27, "url": "https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/", "name": "ShinyHunters 落网：黑进 FBI 的黑客组织（纪录片）"}, {"@type": "ListItem", "position": 28, "url": "https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/", "name": "你的信息在暗网上吗？1.53 亿份身份证件曾被出售"}, {"@type": "ListItem", "position": 29, "url": "https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/", "name": "11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的"}, {"@type": "ListItem", "position": 30, "url": "https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/", "name": "币安被黑：一场假面试，20 分钟卷走 63 亿美元"}]}</script>
 </head>
 <body>
-<div class="topbar"><div class="wrap"><span class="cats"><a href="https://alphaaisender-cloud.github.io/zh/?t=医疗保险欺诈#cases">医疗保险欺诈</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=追款诈骗#cases">追款诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=数据泄露#cases">数据泄露</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=黑客#cases">黑客</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=诈骗团伙#cases">诈骗团伙</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=当面诈骗#cases">当面诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=电话诈骗#cases">电话诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=诈骗案#cases">诈骗案</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=勒索软件#cases">勒索软件</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=电诈园区#cases">电诈园区</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=冒充客服诈骗#cases">冒充客服诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=SIM 卡劫持#cases">SIM 卡劫持</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=情感诈骗#cases">情感诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=恶意软件#cases">恶意软件</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=虚假网站#cases">虚假网站</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=短信诈骗#cases">短信诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=暗网#cases">暗网</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=事实核查#cases">事实核查</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=加密货币被盗#cases">加密货币被盗</a></span><span>每周发布新调查</span></div></div>
+<div class="topbar"><div class="wrap"><span class="cats"><a href="https://alphaaisender-cloud.github.io/zh/?t=公职腐败#cases">公职腐败</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=银行诈骗#cases">银行诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=黑客#cases">黑客</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=账户盗用#cases">账户盗用</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=加密货币诈骗#cases">加密货币诈骗</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=警察腐败#cases">警察腐败</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=医疗保险欺诈#cases">医疗保险欺诈</a> • <a href="https://alphaaisender-cloud.github.io/zh/?t=追款诈骗#cases">追款诈骗</a></span><span>每周发布新调查</span></div></div>
 <header class="head"><div class="wrap">
 <a class="logo H" href="https://alphaaisender-cloud.github.io/zh/" dir="ltr"><i></i>Breach&amp;Trace</a>
 <a class="pill H inv" href="https://alphaaisender-cloud.github.io/zh/#cases">☰ 调查</a>
@@ -211,150 +225,198 @@ footer a{color:var(--soft)}
 <nav class="wrap menu H"><a href="https://alphaaisender-cloud.github.io/zh/#cases">最新</a><a href="https://alphaaisender-cloud.github.io/zh/#protect">保护您的父母</a><a href="https://alphaaisender-cloud.github.io/zh/#about">关于我们</a><a href="https://alphaaisender-cloud.github.io/zh/#notify">获取通知</a><a class="hot" href="#support">支持我们</a></nav>
 <main>
 <section class="hero"><div class="streaks"></div><div class="wrap">
-<div><div class="kick">最新调查 · 2026年12月9日</div>
+<div><div class="kick">最新调查 · 2026年12月22日</div>
 <h1 class="H">揭穿骗局。<br><span>值得信赖的真实案件。</span></h1>
 <p>基于 FBI 警报、美国司法部公告和法庭记录，对真实诈骗和网络犯罪案件进行纪录片式调查——并告诉您具体该怎么做，让这类事情永远不会发生在您或您父母身上。</p>
-<div class="acts"><a class="pill H" href="https://www.youtube.com/watch?v=I2dbCi8bNIE" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/#read">阅读案件</a></div></div>
-<a class="player" href="https://www.youtube.com/watch?v=I2dbCi8bNIE" rel="noopener" target="_blank" aria-label="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人"><img src="https://i.ytimg.com/vi/I2dbCi8bNIE/maxresdefault.jpg" alt="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人" width="1280" height="720"><span class="play"></span><span class="cap">7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人</span></a>
+<div class="acts"><a class="pill H" href="https://www.youtube.com/watch?v=zojCnmJYBN8" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/tiffany-henyard-indictment/#read">阅读案件</a></div></div>
+<a class="player" href="https://www.youtube.com/watch?v=zojCnmJYBN8" rel="noopener" target="_blank" aria-label="蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么"><img src="https://i.ytimg.com/vi/zojCnmJYBN8/maxresdefault.jpg" alt="蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么" width="1280" height="720"><span class="play"></span></a>
 </div></section>
 <div class="wrap">
-<section class="sec" id="cases"><div class="row"><h2 class="H">最新 <span>调查</span></h2><span class="small">22 个案件 · 基于法庭记录</span></div>
-<div class="chips"><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=医疗保险欺诈#cases">医疗保险欺诈</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=追款诈骗#cases">追款诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=数据泄露#cases">数据泄露</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=黑客#cases">黑客</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=诈骗团伙#cases">诈骗团伙</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=当面诈骗#cases">当面诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=电话诈骗#cases">电话诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=诈骗案#cases">诈骗案</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=勒索软件#cases">勒索软件</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=电诈园区#cases">电诈园区</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=冒充客服诈骗#cases">冒充客服诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=SIM 卡劫持#cases">SIM 卡劫持</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=情感诈骗#cases">情感诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=恶意软件#cases">恶意软件</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=虚假网站#cases">虚假网站</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=短信诈骗#cases">短信诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=暗网#cases">暗网</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=事实核查#cases">事实核查</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=加密货币被盗#cases">加密货币被盗</a></div>
-<div class="grid all"><article class="card" data-s="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人 7.3 亿美元的奥巴马医保欺诈：2026 年 12 月 7 日，美国司法部宣布起诉 31 名外国人，指控他们参与大规模 aca 投保欺诈。检方称，该团伙让至少 53.6 万个大多为虚构的人投保。 医疗保险欺诈">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/"><img src="https://i.ytimg.com/vi/I2dbCi8bNIE/maxresdefault.jpg" alt="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人" loading="lazy" width="1280" height="720"><span class="chip">医疗保险欺诈</span><span class="len">11:57</span></a>
-<div class="b"><div class="date">2026年12月9日</div>
+<section class="sec" id="cases"><div class="row"><h2 class="H">最新 <span>调查</span></h2><span class="small">30 个案件 · 基于法庭记录</span></div>
+<div class="chips"><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=公职腐败#cases">公职腐败</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=银行诈骗#cases">银行诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=黑客#cases">黑客</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=账户盗用#cases">账户盗用</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=加密货币诈骗#cases">加密货币诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=警察腐败#cases">警察腐败</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=医疗保险欺诈#cases">医疗保险欺诈</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=追款诈骗#cases">追款诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=数据泄露#cases">数据泄露</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=诈骗团伙#cases">诈骗团伙</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=当面诈骗#cases">当面诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=电话诈骗#cases">电话诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=诈骗案#cases">诈骗案</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=勒索软件#cases">勒索软件</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=电诈园区#cases">电诈园区</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=冒充客服诈骗#cases">冒充客服诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=SIM 卡劫持#cases">SIM 卡劫持</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=情感诈骗#cases">情感诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=恶意软件#cases">恶意软件</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=虚假网站#cases">虚假网站</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=短信诈骗#cases">短信诈骗</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=暗网#cases">暗网</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=事实核查#cases">事实核查</a><a class="tagchip" href="https://alphaaisender-cloud.github.io/zh/?t=加密货币被盗#cases">加密货币被盗</a></div>
+<div class="grid all"><article class="card" data-s="蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么 蒂芙尼·亨亚德（tiffany henyard）被起诉：伊利诺伊州多尔顿镇这位前“超级镇长”面临 11 项联邦指控。她真的面临 105 年监禁吗？我们翻开 34 页的起诉书，追踪钱的去向：谁付的钱、买了什么，以及检方… 公职腐败">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/tiffany-henyard-indictment/"><img src="https://i.ytimg.com/vi/zojCnmJYBN8/maxresdefault.jpg" alt="蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">公职腐败</span> 2026年12月22日 · <span dir="ltr">11:51</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/tiffany-henyard-indictment/">蒂芙尼·亨亚德面临 105 年监禁？起诉书到底写了什么</a></h3>
+<p>蒂芙尼·亨亚德（Tiffany Henyard）被起诉：伊利诺伊州多尔顿镇这位前“超级镇长”面临 11 项联邦指控。她真的面临 105 年监禁吗？我们翻开 34 页的起诉书，追踪钱的去向：谁付的钱、买了什么，以及检方…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=zojCnmJYBN8" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/tiffany-henyard-indictment/#read">阅读</a></div></div>
+</article><article class="card" data-s="存款保险不赔网络攻击——真正能保护你的是这些 存款保险与网络攻击：fdic、cdic、fscs 或 fcs 赔偿黑客造成的损失吗？银行被黑，我的钱有保险吗？简短回答：存款保险在“银行倒闭”时赔付，而不是在有人掏空“你的账户”时赔付。2026 年 12 月 4 日… 银行诈骗">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/deposit-insurance-cyberattack/"><img src="https://i.ytimg.com/vi/eHCbgtJuNHQ/maxresdefault.jpg" alt="存款保险不赔网络攻击——真正能保护你的是这些" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">银行诈骗</span> 2026年12月21日 · <span dir="ltr">23:28</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/deposit-insurance-cyberattack/">存款保险不赔网络攻击——真正能保护你的是这些</a></h3>
+<p>存款保险与网络攻击：FDIC、CDIC、FSCS 或 FCS 赔偿黑客造成的损失吗？银行被黑，我的钱有保险吗？简短回答：存款保险在“银行倒闭”时赔付，而不是在有人掏空“你的账户”时赔付。2026 年 12 月 4 日…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=eHCbgtJuNHQ" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/deposit-insurance-cyberattack/#read">阅读</a></div></div>
+</article><article class="card" data-s="ai 黑客已进入美国银行——你的钱会怎样 银行被 ai 入侵：你存在银行的钱现在安全吗？ai 黑客已经进入银行，下面说明你账户里的钱会怎样。group-ib 称，自 2026 年 9 月以来，ai 代理的入侵波及 10 家银行和 16 家支付公司，其中 6… 黑客">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-us-banks/"><img src="https://i.ytimg.com/vi/9fYeFxWTwz4/maxresdefault.jpg" alt="AI 黑客已进入美国银行——你的钱会怎样" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">黑客</span> 2026年12月19日 · <span dir="ltr">20:40</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-us-banks/">AI 黑客已进入美国银行——你的钱会怎样</a></h3>
+<p>银行被 AI 入侵：你存在银行的钱现在安全吗？AI 黑客已经进入银行，下面说明你账户里的钱会怎样。Group-IB 称，自 2026 年 9 月以来，AI 代理的入侵波及 10 家银行和 16 家支付公司，其中 6…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=9fYeFxWTwz4" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-us-banks/#read">阅读</a></div></div>
+</article></div></section>
+<aside class="sponsor"><div><div class="k H">赞助 · 此广告位招租</div>
+<h3 class="H">您的广告<br>可以在这里</h3>
+<p>身份保护、杀毒软件、密码管理和个人数据删除服务：触达希望保护自己财产和父母的人群。我们只与经过核实的品牌合作。</p>
+<p>联系: <a class="mail" href="mailto:alpha.ai.sender@gmail.com?subject=Sponsorship%20—%20Breach%20%26%20Trace" dir="ltr">alpha.ai.sender@gmail.com</a></p></div>
+<div class="box H">您的标志<br>与信息</div></aside>
+<section class="sec"><div class="grid all"><article class="card" data-s="花钱买美国海军“绝密”安全许可：检方怎么说 珍妮·皮罗新闻发布会，2026 年 12 月 17 日：两名海军内部人员被控出售“绝密”（top secret）安全许可，每份最高 3,000 美元，通过 cash app 付款。 我们用真实的法庭文件解释这起丑闻… 公职腐败">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/navy-security-clearance-fraud/"><img src="https://i.ytimg.com/vi/_FIC2uXnt3Q/maxresdefault.jpg" alt="花钱买美国海军“绝密”安全许可：检方怎么说" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">公职腐败</span> 2026年12月18日 · <span dir="ltr">14:41</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/navy-security-clearance-fraud/">花钱买美国海军“绝密”安全许可：检方怎么说</a></h3>
+<p>珍妮·皮罗新闻发布会，2026 年 12 月 17 日：两名海军内部人员被控出售“绝密”（Top Secret）安全许可，每份最高 3,000 美元，通过 Cash App 付款。 我们用真实的法庭文件解释这起丑闻…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=_FIC2uXnt3Q" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/navy-security-clearance-fraud/#read">阅读</a></div></div>
+</article><article class="card" data-s="ai 网络战打到美国：nasa、17 个州、80 个机构 ai 网络攻击警报：ai 网络战刚刚打到美国。2026 年 12 月的十二天里，ai 黑客侵入了 nasa、能源部、专利局和近 80 个其他政府机构（路透社）。至少 17 个州的失业金网站瘫痪（美联社，初步数字），马… 黑客">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ai-cyberattack-nasa-17-states/"><img src="https://i.ytimg.com/vi/nSOvd5IgOJo/maxresdefault.jpg" alt="AI 网络战打到美国：NASA、17 个州、80 个机构" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">黑客</span> 2026年12月16日 · <span dir="ltr">18:22</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/ai-cyberattack-nasa-17-states/">AI 网络战打到美国：NASA、17 个州、80 个机构</a></h3>
+<p>AI 网络攻击警报：AI 网络战刚刚打到美国。2026 年 12 月的十二天里，AI 黑客侵入了 NASA、能源部、专利局和近 80 个其他政府机构（路透社）。至少 17 个州的失业金网站瘫痪（美联社，初步数字），马…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=nSOvd5IgOJo" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/ai-cyberattack-nasa-17-states/#read">阅读</a></div></div>
+</article><article class="card" data-s="收到这种登录提醒？可能已有人进入你的账户（fbi 警告） 有人在你的账户里吗？一条陌生的登录提醒、一个你没有请求的验证码，接着是“银行”来电——对方可能已经进去了。fbi 统计到 5,100 多起账户盗用投诉，损失超过 2.62 亿美元。本片说明他们如何进入、3 起联邦案件… 账户盗用">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/account-takeover-login-alert/"><img src="https://i.ytimg.com/vi/KLeDfnv5dAo/maxresdefault.jpg" alt="收到这种登录提醒？可能已有人进入你的账户（FBI 警告）" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">账户盗用</span> 2026年12月14日 · <span dir="ltr">17:01</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/account-takeover-login-alert/">收到这种登录提醒？可能已有人进入你的账户（FBI 警告）</a></h3>
+<p>有人在你的账户里吗？一条陌生的登录提醒、一个你没有请求的验证码，接着是“银行”来电——对方可能已经进去了。FBI 统计到 5,100 多起账户盗用投诉，损失超过 2.62 亿美元。本片说明他们如何进入、3 起联邦案件…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=KLeDfnv5dAo" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/account-takeover-login-alert/#read">阅读</a></div></div>
+</article><article class="card" data-s="收到比特币“量子钱包”短信？2 家交易所说这是骗局 比特币量子钱包骗局：如果有信息要你在 24 小时内把比特币转到“量子安全钱包”，那就是诈骗。币安（12 月 3 日）和 upbit（2026 年 12 月 10 日）都警告有假冒的“量子升级”和“钱包迁移”信息。 本… 加密货币诈骗">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/bitcoin-quantum-wallet-scam/"><img src="https://i.ytimg.com/vi/4dyMa9Rz-lw/maxresdefault.jpg" alt="收到比特币“量子钱包”短信？2 家交易所说这是骗局" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">加密货币诈骗</span> 2026年12月13日 · <span dir="ltr">17:12</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/bitcoin-quantum-wallet-scam/">收到比特币“量子钱包”短信？2 家交易所说这是骗局</a></h3>
+<p>比特币量子钱包骗局：如果有信息要你在 24 小时内把比特币转到“量子安全钱包”，那就是诈骗。币安（12 月 3 日）和 Upbit（2026 年 12 月 10 日）都警告有假冒的“量子升级”和“钱包迁移”信息。 本…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=4dyMa9Rz-lw" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/bitcoin-quantum-wallet-scam/#read">阅读</a></div></div>
+</article><article class="card" data-s="fbi 端掉阿尔伯克基酒驾执法警察：madd“年度警官”收受贿赂 至少 15 年来，在新墨西哥州阿尔伯克基，拿工资抓酒驾的警察却在向酒驾者出售自由。辩方调查员里卡多·“里克”·门德斯在宣誓的认罪协议中承认，“dwi enterprise”几乎渗透了整个阿尔伯克基警局酒驾执法组。警察… 警察腐败">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/albuquerque-dwi-bribery-ring/"><img src="https://i.ytimg.com/vi/nP9TT0UH9go/maxresdefault.jpg" alt="FBI 端掉阿尔伯克基酒驾执法警察：MADD“年度警官”收受贿赂" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">警察腐败</span> 2026年12月11日 · <span dir="ltr">15:19</span></div>
+<h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/albuquerque-dwi-bribery-ring/">FBI 端掉阿尔伯克基酒驾执法警察：MADD“年度警官”收受贿赂</a></h3>
+<p>至少 15 年来，在新墨西哥州阿尔伯克基，拿工资抓酒驾的警察却在向酒驾者出售自由。辩方调查员里卡多·“里克”·门德斯在宣誓的认罪协议中承认，“DWI Enterprise”几乎渗透了整个阿尔伯克基警局酒驾执法组。警察…</p>
+<div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=nP9TT0UH9go" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/albuquerque-dwi-bribery-ring/#read">阅读</a></div></div>
+</article><article class="card" data-s="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人 7.3 亿美元的奥巴马医保欺诈：2026 年 12 月 7 日，美国司法部宣布起诉 31 名外国人，指控他们参与大规模 aca 投保欺诈。检方称，该团伙让至少 53.6 万个大多为虚构的人投保。 医疗保险欺诈">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/"><img src="https://i.ytimg.com/vi/I2dbCi8bNIE/maxresdefault.jpg" alt="7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">医疗保险欺诈</span> 2026年12月9日 · <span dir="ltr">11:57</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/">7.3 亿美元奥巴马医保欺诈：假发、裙子和 53.6 万个虚构的人</a></h3>
 <p>7.3 亿美元的奥巴马医保欺诈：2026 年 12 月 7 日，美国司法部宣布起诉 31 名外国人，指控他们参与大规模 ACA 投保欺诈。检方称，该团伙让至少 53.6 万个大多为虚构的人投保。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=I2dbCi8bNIE" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/obamacare-730m-fraud/#read">阅读</a></div></div>
 </article><article class="card" data-s="加密货币损失 4.4 万美元？接下来是假冒 fbi 的诈骗 加密货币追款诈骗：一名投资者转出价值 4.4 万美元的比特币后，一个“联邦机构”用 gmail 发来邮件，提出收费帮他追回。检方称，幕后正是拿走这笔钱的同一伙人。 追款诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/"><img src="https://i.ytimg.com/vi/GanJ8-_5Pxc/maxresdefault.jpg" alt="加密货币损失 4.4 万美元？接下来是假冒 FBI 的诈骗" loading="lazy" width="1280" height="720"><span class="chip">追款诈骗</span><span class="len">17:03</span></a>
-<div class="b"><div class="date">2026年12月8日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/"><img src="https://i.ytimg.com/vi/GanJ8-_5Pxc/maxresdefault.jpg" alt="加密货币损失 4.4 万美元？接下来是假冒 FBI 的诈骗" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">追款诈骗</span> 2026年12月8日 · <span dir="ltr">17:03</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/">加密货币损失 4.4 万美元？接下来是假冒 FBI 的诈骗</a></h3>
 <p>加密货币追款诈骗：一名投资者转出价值 4.4 万美元的比特币后，一个“联邦机构”用 Gmail 发来邮件，提出收费帮他追回。检方称，幕后正是拿走这笔钱的同一伙人。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=GanJ8-_5Pxc" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/recovery-scam-fake-fbi/#read">阅读</a></div></div>
 </article><article class="card" data-s="如果你用 doordash，小心这个新骗局 doordash 遭黑客入侵：2026 年 12 月 3 日，doordash 表示攻击者使用“自动化 ai 工具”获取了客户的姓名、电子邮箱、电话号码和送货地址。被拿走了什么、没有被拿走什么，以及接下来会出现的诈骗信息。 数据泄露">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/"><img src="https://i.ytimg.com/vi/qy2khADeFrs/maxresdefault.jpg" alt="如果你用 DoorDash，小心这个新骗局" loading="lazy" width="1280" height="720"><span class="chip">数据泄露</span><span class="len">14:08</span></a>
-<div class="b"><div class="date">2026年12月6日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/"><img src="https://i.ytimg.com/vi/qy2khADeFrs/maxresdefault.jpg" alt="如果你用 DoorDash，小心这个新骗局" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">数据泄露</span> 2026年12月6日 · <span dir="ltr">14:08</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/">如果你用 DoorDash，小心这个新骗局</a></h3>
 <p>DoorDash 遭黑客入侵：2026 年 12 月 3 日，DoorDash 表示攻击者使用“自动化 AI 工具”获取了客户的姓名、电子邮箱、电话号码和送货地址。被拿走了什么、没有被拿走什么，以及接下来会出现的诈骗信息。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=qy2khADeFrs" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/doordash-hacked-text-scam/#read">阅读</a></div></div>
-</article></div></section>
-<aside class="sponsor"><div><div class="k H">赞助 · 此广告位招租</div>
-<h3 class="H">您的广告<br>可以在这里</h3>
-<p>区块链取证与加密货币追踪公司：触达刚刚损失加密货币、需要真正调查的人——追踪钱包地址，整理好可交给 FBI 和警方的案卷。不是“追回资金”的承诺。</p>
-<p>联系: <a class="mail" href="mailto:alpha.ai.sender@gmail.com?subject=Sponsorship%20—%20Breach%20%26%20Trace" dir="ltr">alpha.ai.sender@gmail.com</a></p></div>
-<div class="box H">您的标志<br>与信息</div></aside>
-<section class="sec"><div class="grid all"><article class="card" data-s="ai 黑客破解了加密吗？没有。他们做了更糟的事 2026 年 11 月的一周内，ai 黑客袭击了英国、加拿大和美国，但他们并没有破解加密。真正的攻击更快、更隐蔽，而且利用的是老漏洞。只看官方文件：两个热门谣言核查，以及今晚要做的 6 件事。 黑客">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/"><img src="https://i.ytimg.com/vi/rlGxFRShBtM/maxresdefault.jpg" alt="AI 黑客破解了加密吗？没有。他们做了更糟的事" loading="lazy" width="1280" height="720"><span class="chip">黑客</span><span class="len">19:24</span></a>
-<div class="b"><div class="date">2026年12月5日</div>
+</article><article class="card" data-s="ai 黑客破解了加密吗？没有。他们做了更糟的事 2026 年 11 月的一周内，ai 黑客袭击了英国、加拿大和美国，但他们并没有破解加密。真正的攻击更快、更隐蔽，而且利用的是老漏洞。只看官方文件：两个热门谣言核查，以及今晚要做的 6 件事。 黑客">
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/"><img src="https://i.ytimg.com/vi/rlGxFRShBtM/maxresdefault.jpg" alt="AI 黑客破解了加密吗？没有。他们做了更糟的事" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">黑客</span> 2026年12月5日 · <span dir="ltr">19:24</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/">AI 黑客破解了加密吗？没有。他们做了更糟的事</a></h3>
 <p>2026 年 11 月的一周内，AI 黑客袭击了英国、加拿大和美国，但他们并没有破解加密。真正的攻击更快、更隐蔽，而且利用的是老漏洞。只看官方文件：两个热门谣言核查，以及今晚要做的 6 件事。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=rlGxFRShBtM" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/ai-hackers-governments/#read">阅读</a></div></div>
 </article><article class="card" data-s="youtube 博主把骗子拍了下来：6,500 万美元大案曝光 2020 年，scammer payback 和 trilogy media 拍下了一个 6,500 万美元诈骗团伙的取款人。如今案件进入联邦法院：25 名被捕被告全部认罪，其中两人承认自己就是 youtube 视频里的人。 诈骗团伙">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/"><img src="https://i.ytimg.com/vi/nOk9Jx8HDi0/maxresdefault.jpg" alt="YouTube 博主把骗子拍了下来：6,500 万美元大案曝光" loading="lazy" width="1280" height="720"><span class="chip">诈骗团伙</span><span class="len">12:47</span></a>
-<div class="b"><div class="date">2026年12月3日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/"><img src="https://i.ytimg.com/vi/nOk9Jx8HDi0/maxresdefault.jpg" alt="YouTube 博主把骗子拍了下来：6,500 万美元大案曝光" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">诈骗团伙</span> 2026年12月3日 · <span dir="ltr">12:47</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/">YouTube 博主把骗子拍了下来：6,500 万美元大案曝光</a></h3>
 <p>2020 年，Scammer Payback 和 Trilogy Media 拍下了一个 6,500 万美元诈骗团伙的取款人。如今案件进入联邦法院：25 名被捕被告全部认罪，其中两人承认自己就是 YouTube 视频里的人。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=nOk9Jx8HDi0" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/scammer-payback-65m-ring/#read">阅读</a></div></div>
 </article><article class="card" data-s="免费试用品骗局：商场里一份小样为何让她损失 53,500 美元 商场免费试用品骗局？据 npr 报道，一位 82 岁的退休教师为了一份免费试用品停下脚步，结果被扣款 53,500 美元。门店进货价 19.50 美元的面霜，建议零售价竟是 1,300 美元。 当面诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/"><img src="https://i.ytimg.com/vi/ZbYJaqGT7kI/maxresdefault.jpg" alt="免费试用品骗局：商场里一份小样为何让她损失 53,500 美元" loading="lazy" width="1280" height="720"><span class="chip">当面诈骗</span><span class="len">15:10</span></a>
-<div class="b"><div class="date">2026年12月1日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/"><img src="https://i.ytimg.com/vi/ZbYJaqGT7kI/maxresdefault.jpg" alt="免费试用品骗局：商场里一份小样为何让她损失 53,500 美元" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">当面诈骗</span> 2026年12月1日 · <span dir="ltr">15:10</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/">免费试用品骗局：商场里一份小样为何让她损失 53,500 美元</a></h3>
 <p>商场免费试用品骗局？据 NPR 报道，一位 82 岁的退休教师为了一份免费试用品停下脚步，结果被扣款 53,500 美元。门店进货价 19.50 美元的面霜，建议零售价竟是 1,300 美元。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=ZbYJaqGT7kI" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/free-sample-scam/#read">阅读</a></div></div>
 </article><article class="card" data-s="为什么接起骚扰电话后没人说话（这不是故障） 你说“喂”之后的沉默不是故障：美国规定给呼叫方两秒钟。没人？那是机器拨了你——随后往往还有“第二通电话”。 电话诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/"><img src="https://i.ytimg.com/vi/jh9iuOan59A/maxresdefault.jpg" alt="为什么接起骚扰电话后没人说话（这不是故障）" loading="lazy" width="1280" height="720"><span class="chip">电话诈骗</span><span class="len">15:36</span></a>
-<div class="b"><div class="date">2026年11月29日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/"><img src="https://i.ytimg.com/vi/jh9iuOan59A/maxresdefault.jpg" alt="为什么接起骚扰电话后没人说话（这不是故障）" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">电话诈骗</span> 2026年11月29日 · <span dir="ltr">15:36</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/">为什么接起骚扰电话后没人说话（这不是故障）</a></h3>
 <p>你说“喂”之后的沉默不是故障：美国规定给呼叫方两秒钟。没人？那是机器拨了你——随后往往还有“第二通电话”。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=jh9iuOan59A" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/silent-spam-calls/#read">阅读</a></div></div>
 </article><article class="card" data-s="抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易 休斯敦一笔交易，两个价格：实付 6690 万美元，向贷方出示 9780 万美元，借款超过楼价。判刑 50 个月——以及如何保护你的房子。 诈骗案">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/"><img src="https://i.ytimg.com/vi/MzQlQKVT4zg/maxresdefault.jpg" alt="抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易" loading="lazy" width="1280" height="720"><span class="chip">诈骗案</span><span class="len">12:02</span></a>
-<div class="b"><div class="date">2026年11月27日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/"><img src="https://i.ytimg.com/vi/MzQlQKVT4zg/maxresdefault.jpg" alt="抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">诈骗案</span> 2026年11月27日 · <span dir="ltr">12:02</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/">抵押贷款欺诈纪录片：一笔 2.29 亿美元、两个价格的交易</a></h3>
 <p>休斯敦一笔交易，两个价格：实付 6690 万美元，向贷方出示 9780 万美元，借款超过楼价。判刑 50 个月——以及如何保护你的房子。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=MzQlQKVT4zg" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/mortgage-fraud-two-prices/#read">阅读</a></div></div>
 </article><article class="card" data-s="史上最大医院勒索软件攻击？7000 万份病历 医院给你寄了“数据安全事件通知”？你的病历可能已在暗网出售。与 inc、lynx 勒索软件合作的“8-digits team”一名涉嫌成员已从意大利引渡至美国。本期讲清攻击手法和收信后该做什么。 勒索软件">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/"><img src="https://i.ytimg.com/vi/FOUHfFlorz4/maxresdefault.jpg" alt="史上最大医院勒索软件攻击？7000 万份病历" loading="lazy" width="1280" height="720"><span class="chip">勒索软件</span><span class="len">9:31</span></a>
-<div class="b"><div class="date">2026年11月27日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/"><img src="https://i.ytimg.com/vi/FOUHfFlorz4/maxresdefault.jpg" alt="史上最大医院勒索软件攻击？7000 万份病历" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">勒索软件</span> 2026年11月27日 · <span dir="ltr">9:31</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/">史上最大医院勒索软件攻击？7000 万份病历</a></h3>
 <p>医院给你寄了“数据安全事件通知”？你的病历可能已在暗网出售。与 INC、Lynx 勒索软件合作的“8-Digits Team”一名涉嫌成员已从意大利引渡至美国。本期讲清攻击手法和收信后该做什么。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=FOUHfFlorz4" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/ransomware-hospitals-8-digits/#read">阅读</a></div></div>
 </article><article class="card" data-s="电诈园区：fbi 刚刚端掉 29 个针对你的诈骗中心 许多“发错号码”短信背后，是东南亚戒备森严的诈骗园区。fbi 端掉了 29 个：冻结近 170 亿美元，解救 2200 多人。 电诈园区">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/"><img src="https://i.ytimg.com/vi/gx3CNJ9bz7A/maxresdefault.jpg" alt="电诈园区：FBI 刚刚端掉 29 个针对你的诈骗中心" loading="lazy" width="1280" height="720"><span class="chip">电诈园区</span><span class="len">11:35</span></a>
-<div class="b"><div class="date">2026年11月27日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/"><img src="https://i.ytimg.com/vi/gx3CNJ9bz7A/maxresdefault.jpg" alt="电诈园区：FBI 刚刚端掉 29 个针对你的诈骗中心" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">电诈园区</span> 2026年11月27日 · <span dir="ltr">11:35</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/">电诈园区：FBI 刚刚端掉 29 个针对你的诈骗中心</a></h3>
 <p>许多“发错号码”短信背后，是东南亚戒备森严的诈骗园区。FBI 端掉了 29 个：冻结近 170 亿美元，解救 2200 多人。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=gx3CNJ9bz7A" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/scam-compounds/#read">阅读</a></div></div>
 </article><article class="card" data-s="冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失 弹窗说你的电脑被锁定，并给出一个电话号码。就这样，330 多名美国老人在自家门口把 1.47 亿美元的现金和金条交给了取件人。 冒充客服诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/"><img src="https://i.ytimg.com/vi/F-Ik0VgbfJM/maxresdefault.jpg" alt="冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失" loading="lazy" width="1280" height="720"><span class="chip">冒充客服诈骗</span><span class="len">11:37</span></a>
-<div class="b"><div class="date">2026年11月27日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/"><img src="https://i.ytimg.com/vi/F-Ik0VgbfJM/maxresdefault.jpg" alt="冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">冒充客服诈骗</span> 2026年11月27日 · <span dir="ltr">11:37</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/">冒充技术支持诈骗：价值 1.47 亿美元的金条如何消失</a></h3>
 <p>弹窗说你的电脑被锁定，并给出一个电话号码。就这样，330 多名美国老人在自家门口把 1.47 亿美元的现金和金条交给了取件人。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=F-Ik0VgbfJM" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/tech-support-scam-gold-bars/#read">阅读</a></div></div>
 </article><article class="card" data-s="sim 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元 手机在家突然显示“sos”？可能有人正在转走你的号码。五名年轻人就这样盗走 1160 万美元加密货币——如今已全部被判刑。 sim 卡劫持">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/"><img src="https://i.ytimg.com/vi/US5Q-Tl5wC0/maxresdefault.jpg" alt="SIM 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元" loading="lazy" width="1280" height="720"><span class="chip">SIM 卡劫持</span><span class="len">11:18</span></a>
-<div class="b"><div class="date">2026年11月24日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/"><img src="https://i.ytimg.com/vi/US5Q-Tl5wC0/maxresdefault.jpg" alt="SIM 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">SIM 卡劫持</span> 2026年11月24日 · <span dir="ltr">11:18</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/">SIM 卡劫持：5 名男子如何用被盗手机号卷走 1160 万美元</a></h3>
 <p>手机在家突然显示“SOS”？可能有人正在转走你的号码。五名年轻人就这样盗走 1160 万美元加密货币——如今已全部被判刑。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=US5Q-Tl5wC0" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/sim-swap-scam/#read">阅读</a></div></div>
 </article><article class="card" data-s="冒充苹果客服诈骗：一通电话让她损失近 60 万美元 收到一封邮件，说你买了一部 899 美元的 iphone，还留了“取消请致电”的号码？别打。一通假“苹果客服”电话让一名女性损失近 60 万美元。 冒充客服诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/"><img src="https://i.ytimg.com/vi/oguKfSotKwA/maxresdefault.jpg" alt="冒充苹果客服诈骗：一通电话让她损失近 60 万美元" loading="lazy" width="1280" height="720"><span class="chip">冒充客服诈骗</span><span class="len">13:31</span></a>
-<div class="b"><div class="date">2026年11月22日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/"><img src="https://i.ytimg.com/vi/oguKfSotKwA/maxresdefault.jpg" alt="冒充苹果客服诈骗：一通电话让她损失近 60 万美元" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">冒充客服诈骗</span> 2026年11月22日 · <span dir="ltr">13:31</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/">冒充苹果客服诈骗：一通电话让她损失近 60 万美元</a></h3>
 <p>收到一封邮件，说你买了一部 899 美元的 iPhone，还留了“取消请致电”的号码？别打。一通假“苹果客服”电话让一名女性损失近 60 万美元。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=oguKfSotKwA" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/apple-support-scam/#read">阅读</a></div></div>
 </article><article class="card" data-s="情感诈骗：如果网恋对象提出这个要求，那就是假的 转到 whatsapp、从不开摄像头、然后要钱“就到周五”：这套话术骗走 30 多名女性 350 万美元。主犯获刑 25 年，fbi 仍在追捕其同伙。 情感诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/"><img src="https://i.ytimg.com/vi/iMXpnxGZDvA/maxresdefault.jpg" alt="情感诈骗：如果网恋对象提出这个要求，那就是假的" loading="lazy" width="1280" height="720"><span class="chip">情感诈骗</span><span class="len">12:57</span></a>
-<div class="b"><div class="date">2026年11月20日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/"><img src="https://i.ytimg.com/vi/iMXpnxGZDvA/maxresdefault.jpg" alt="情感诈骗：如果网恋对象提出这个要求，那就是假的" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">情感诈骗</span> 2026年11月20日 · <span dir="ltr">12:57</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/">情感诈骗：如果网恋对象提出这个要求，那就是假的</a></h3>
 <p>转到 WhatsApp、从不开摄像头、然后要钱“就到周五”：这套话术骗走 30 多名女性 350 万美元。主犯获刑 25 年，FBI 仍在追捕其同伙。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=iMXpnxGZDvA" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/romance-scam-fbi-case/#read">阅读</a></div></div>
 </article><article class="card" data-s="gta 6 ps5 模拟器和 pc 下载：都是假的——里面到底是什么 gta 6 没有 pc 版，也没有任何模拟器能运行它。虚假下载会盗取你的密码以及 steam、rockstar 和加密货币账户。 恶意软件">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/"><img src="https://i.ytimg.com/vi/vtnE8j_-xT0/maxresdefault.jpg" alt="GTA 6 PS5 模拟器和 PC 下载：都是假的——里面到底是什么" loading="lazy" width="1280" height="720"><span class="chip">恶意软件</span><span class="len">10:06</span></a>
-<div class="b"><div class="date">2026年11月18日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/"><img src="https://i.ytimg.com/vi/vtnE8j_-xT0/maxresdefault.jpg" alt="GTA 6 PS5 模拟器和 PC 下载：都是假的——里面到底是什么" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">恶意软件</span> 2026年11月18日 · <span dir="ltr">10:06</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/">GTA 6 PS5 模拟器和 PC 下载：都是假的——里面到底是什么</a></h3>
 <p>GTA 6 没有 PC 版，也没有任何模拟器能运行它。虚假下载会盗取你的密码以及 Steam、Rockstar 和加密货币账户。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=vtnE8j_-xT0" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/gta-6-pc-download-scam/#read">阅读</a></div></div>
 </article><article class="card" data-s="2026 黑色星期五优惠：虚假网站如何盗走你的银行卡 超过 1 万家虚假网店仿冒 166 个品牌。美国人在从未送达的订单上损失 5.03 亿美元——以及虚假网站唯一伪造不了的东西。 虚假网站">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/"><img src="https://i.ytimg.com/vi/UVKnxYlXhm0/maxresdefault.jpg" alt="2026 黑色星期五优惠：虚假网站如何盗走你的银行卡" loading="lazy" width="1280" height="720"><span class="chip">虚假网站</span><span class="len">9:59</span></a>
-<div class="b"><div class="date">2026年11月17日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/"><img src="https://i.ytimg.com/vi/UVKnxYlXhm0/maxresdefault.jpg" alt="2026 黑色星期五优惠：虚假网站如何盗走你的银行卡" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">虚假网站</span> 2026年11月17日 · <span dir="ltr">9:59</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/">2026 黑色星期五优惠：虚假网站如何盗走你的银行卡</a></h3>
 <p>超过 1 万家虚假网店仿冒 166 个品牌。美国人在从未送达的订单上损失 5.03 亿美元——以及虚假网站唯一伪造不了的东西。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=UVKnxYlXhm0" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/black-friday-fake-websites/#read">阅读</a></div></div>
 </article><article class="card" data-s="cia 金条案：一名官员如何用一句话骗走 1.94 亿美元 一名 cia 高级官员家中搜出 298 根金条。一个虚构的绝密项目，一句“你没有知情的必要”——骗走 1.94 亿美元公款。 诈骗案">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/"><img src="https://i.ytimg.com/vi/RxtUz9vWrfw/maxresdefault.jpg" alt="CIA 金条案：一名官员如何用一句话骗走 1.94 亿美元" loading="lazy" width="1280" height="720"><span class="chip">诈骗案</span><span class="len">12:41</span></a>
-<div class="b"><div class="date">2026年11月15日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/"><img src="https://i.ytimg.com/vi/RxtUz9vWrfw/maxresdefault.jpg" alt="CIA 金条案：一名官员如何用一句话骗走 1.94 亿美元" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">诈骗案</span> 2026年11月15日 · <span dir="ltr">12:41</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/">CIA 金条案：一名官员如何用一句话骗走 1.94 亿美元</a></h3>
 <p>一名 CIA 高级官员家中搜出 298 根金条。一个虚构的绝密项目，一句“你没有知情的必要”——骗走 1.94 亿美元公款。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=RxtUz9vWrfw" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/cia-officer-gold-bars-david-rush/#read">阅读</a></div></div>
 </article><article class="card" data-s="为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站 关于过路费、包裹或“可疑交易”的短信，可能来自汽车后备箱里的伪基站。6 个国家的真实案件——以及能保护你的那个设置。 短信诈骗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/"><img src="https://i.ytimg.com/vi/MA5hYCPByhU/maxresdefault.jpg" alt="为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站" loading="lazy" width="1280" height="720"><span class="chip">短信诈骗</span><span class="len">17:05</span></a>
-<div class="b"><div class="date">2026年11月13日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/"><img src="https://i.ytimg.com/vi/MA5hYCPByhU/maxresdefault.jpg" alt="为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">短信诈骗</span> 2026年11月13日 · <span dir="ltr">17:05</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/">为什么我收到这么多垃圾短信？警方在汽车里发现了伪基站</a></h3>
 <p>关于过路费、包裹或“可疑交易”的短信，可能来自汽车后备箱里的伪基站。6 个国家的真实案件——以及能保护你的那个设置。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=MA5hYCPByhU" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/spam-texts-fake-cell-towers/#read">阅读</a></div></div>
 </article><article class="card" data-s="shinyhunters 落网：黑进 fbi 的黑客组织（纪录片） 他们黑进了 fbi 招聘网站，声称掌握 5000 多名 fbi 人员数据。一个月内，荷兰、约旦和美国相继逮捕——其中一人的工作本该是保护受害者。附 fbi 建议的 7 个自保步骤。 黑客">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/"><img src="https://i.ytimg.com/vi/wIm_-3YWz2k/maxresdefault.jpg" alt="ShinyHunters 落网：黑进 FBI 的黑客组织（纪录片）" loading="lazy" width="1280" height="720"><span class="chip">黑客</span><span class="len">16:38</span></a>
-<div class="b"><div class="date">2026年11月11日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/"><img src="https://i.ytimg.com/vi/wIm_-3YWz2k/maxresdefault.jpg" alt="ShinyHunters 落网：黑进 FBI 的黑客组织（纪录片）" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">黑客</span> 2026年11月11日 · <span dir="ltr">16:38</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/">ShinyHunters 落网：黑进 FBI 的黑客组织（纪录片）</a></h3>
 <p>他们黑进了 FBI 招聘网站，声称掌握 5000 多名 FBI 人员数据。一个月内，荷兰、约旦和美国相继逮捕——其中一人的工作本该是保护受害者。附 FBI 建议的 7 个自保步骤。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=wIm_-3YWz2k" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/shinyhunters-arrested/#read">阅读</a></div></div>
 </article><article class="card" data-s="你的信息在暗网上吗？1.53 亿份身份证件曾被出售 在租车柜台递出驾照两分钟——一年后，那份扫描件在一个俄语黑客论坛上出售。与另外 1.53 亿份一起。 暗网">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/"><img src="https://i.ytimg.com/vi/H1E1BgsUEqY/maxresdefault.jpg" alt="你的信息在暗网上吗？1.53 亿份身份证件曾被出售" loading="lazy" width="1280" height="720"><span class="chip">暗网</span><span class="len">15:33</span></a>
-<div class="b"><div class="date">2026年11月9日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/"><img src="https://i.ytimg.com/vi/H1E1BgsUEqY/maxresdefault.jpg" alt="你的信息在暗网上吗？1.53 亿份身份证件曾被出售" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">暗网</span> 2026年11月9日 · <span dir="ltr">15:33</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/">你的信息在暗网上吗？1.53 亿份身份证件曾被出售</a></h3>
 <p>在租车柜台递出驾照两分钟——一年后，那份扫描件在一个俄语黑客论坛上出售。与另外 1.53 亿份一起。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=H1E1BgsUEqY" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/is-my-information-on-the-dark-web/#read">阅读</a></div></div>
 </article><article class="card" data-s="11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的 2026 年 11 月 17 日并没有任何预定的网络攻击。唯一的官方警报是紧急警报系统测试。我们追溯到了第一条帖子。 事实核查">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/"><img src="https://i.ytimg.com/vi/0LzfTwcbO9k/maxresdefault.jpg" alt="11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的" loading="lazy" width="1280" height="720"><span class="chip">事实核查</span><span class="len">15:32</span></a>
-<div class="b"><div class="date">2026年11月6日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/"><img src="https://i.ytimg.com/vi/0LzfTwcbO9k/maxresdefault.jpg" alt="11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">事实核查</span> 2026年11月6日 · <span dir="ltr">15:32</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/">11 月 17 日“网络攻击”：谁带的节奏——以及什么是真的</a></h3>
 <p>2026 年 11 月 17 日并没有任何预定的网络攻击。唯一的官方警报是紧急警报系统测试。我们追溯到了第一条帖子。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=0LzfTwcbO9k" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/november-17-cyberattack-rumor/#read">阅读</a></div></div>
 </article><article class="card" data-s="币安被黑：一场假面试，20 分钟卷走 63 亿美元 一名币安工程师受邀参加面试，公司并不存在，“编程测试”是恶意软件——几周后约 63 亿美元在 20 分钟内被转走。fbi 称幕后是朝鲜黑客组织，本期逐步还原并告诉你如何防范。 加密货币被盗">
-<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/"><img src="https://i.ytimg.com/vi/Rj35hhepZOU/maxresdefault.jpg" alt="币安被黑：一场假面试，20 分钟卷走 63 亿美元" loading="lazy" width="1280" height="720"><span class="chip">加密货币被盗</span><span class="len">18:07</span></a>
-<div class="b"><div class="date">2026年11月4日</div>
+<a class="im" href="https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/"><img src="https://i.ytimg.com/vi/Rj35hhepZOU/maxresdefault.jpg" alt="币安被黑：一场假面试，20 分钟卷走 63 亿美元" loading="lazy" width="1280" height="720"></a>
+<div class="b"><div class="date"><span class="ctag">加密货币被盗</span> 2026年11月4日 · <span dir="ltr">18:07</span></div>
 <h3 class="H"><a href="https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/">币安被黑：一场假面试，20 分钟卷走 63 亿美元</a></h3>
 <p>一名币安工程师受邀参加面试，公司并不存在，“编程测试”是恶意软件——几周后约 63 亿美元在 20 分钟内被转走。FBI 称幕后是朝鲜黑客组织，本期逐步还原并告诉你如何防范。</p>
 <div class="acts"><a class="pill sm H" href="https://www.youtube.com/watch?v=Rj35hhepZOU" rel="noopener" target="_blank">▶ 在 YouTube 观看</a><a class="pill sm ghost H" href="https://alphaaisender-cloud.github.io/zh/cases/binance-hack-fake-job-interview/#read">阅读</a></div></div>
@@ -386,6 +448,7 @@ var p=new URLSearchParams(location.search),v0=p.get('q')||p.get('t')||'';
 if(cards.length&&v0){q&&(q.value=v0);run(v0);}
 if(q){q.addEventListener('input',function(){if(cards.length)run(q.value)});
 q.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&!document.querySelector('.grid.all')){location.href='https://alphaaisender-cloud.github.io/zh/?q='+encodeURIComponent(q.value)+'#cases'}});}
+var f=document.querySelector('.player.embed iframe'),t=parseInt(p.get('start')||'',10);if(f&&t>0)f.src+='&start='+t;
 [].forEach.call(document.querySelectorAll('code[data-copy]'),function(c){c.title='点击复制';c.addEventListener('click',function(){navigator.clipboard&&navigator.clipboard.writeText(c.getAttribute('data-copy'));c.textContent='已复制 ✓';setTimeout(function(){c.textContent=c.getAttribute('data-copy')},1500)})});
 })();</script>
 </body>
